@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Museum</title>
+
+    <style>
+        body {
+            background-color: #e8dcc7;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            padding: 60px;
+            }
+
+        .paper {
+            max-width: 800px;
+            margin: auto;
+            padding: 60px;
+            background:
+                linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px),
+                linear-gradient(circle at center, #f5ecd9 0%, #e6d2b5 100%);
+            background-size: 100% 28px, cover;
+            border-radius: 20px;
+            box-shadow: 
+                inset 0 0 120px rgba(60,30,10,0.6),
+                0 0 40px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #6b5b73;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            color: #6b5b73;
+        }
+
+        h2 {
+            color: #6b5b73;
+            margin-top: 40px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #444;
+
+        }
+
+        .poster {
+            width: 85%;
+            max-width: 600px;
+            display: block;
+            margin: 30px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+    </style>
+
+    <script>
+        function unlock() {
+            var password = document.getElementById("passwordInput").value;
+
+            if (password === "Youthrot") {
+                document.getElementById("lockscreen").style.display = "none";
+                document.getElementById("museumContent").style.display = "block";
+            } else {
+                document.getElementById("error").innerText = "Wrong Password.";
+            }
+        }
+    </script>
+
+    </head>
+
+    <body>
+
+    <div id="lockscreen" class="paper" style="text-align:center;">
+        <h1>Our Love Museum</h1>
+        <img src="anakin.jpg" class="poster">
+        <br><br>
+        <h1><em>Private Enterance</h1><br>
+        <p>This museum opens only for one heart..</em></p>
+
+        <form onsubmit="unlock(); return false;">
+            <input type="password" id="passwordInput" placeholder="Enter the password" style="padding:10px; font-size:16px;">
+            <br><Br>
+            <button type="submit" style="padding:10px 20px; font-size:16px;">Enter</button>
+        </form>
+
+        <p id="error" style="color:red;"></p>
+    </div>
+
+    <div id="museumContent" class="paper" style="display:none;">
+
+        <h1>Our Love Museum</h1>
+
+            <nav>
+                <a href="poetry.html">Poetry & Letters</a>
+                <a href="movies.html">Movies & Series</a>
+                <a href="songs.html">Songs</a>
+                <a href="drawings.html">Drawings</a>
+            </nav>
+
+            <img src="firstmusic.jpg" class="poster">
+
+            <h2>Main Hall</h2>
+
+            <P>
+                This is not just a website,<br>
+                It is a place where memories learned how to stay,<br><br>
+                it is where our souls meet.<br>
+                Everything here was made with pure love.
+                And its meant for one person only.
+                (I lobe my good boy 7modi bery bery much)
+            </P>
+
+            <img src="firstpic2.jpg" class="poster">
+
+            <p>
+                Every single word here is a trace of us,
+                carefully placed like an artifact,
+                meant to be found again and again.
+            </p>
+
+            <img src="couple1.jpg" class="poster">
+
+    </div>
+
+    </div>
+    
+</body>
+</html>
